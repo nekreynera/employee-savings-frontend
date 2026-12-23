@@ -1,0 +1,419 @@
+
+/* =========================================
+   DASHBOARD DESIGN
+========================================= */
+
+.dashboard-page {
+    color: #263238;
+}
+
+.dashboard-page .page-title {
+    font-size: 1.45rem;
+    font-weight: 750;
+    letter-spacing: -0.5px;
+    color: #173D34;
+}
+
+.dashboard-page .page-subtitle {
+    font-size: 0.85rem;
+    color: #83918C;
+}
+
+.dashboard-page .section-title {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #25483D;
+    letter-spacing: -0.2px;
+}
+
+.dashboard-page .content-card {
+    background: #FFFFFF;
+    border: 1px solid #E9EFEC;
+    border-radius: 14px;
+    box-shadow: 0 3px 15px rgba(24, 65, 51, 0.035);
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.dashboard-page .content-card:hover {
+    box-shadow: 0 7px 22px rgba(24, 65, 51, 0.065);
+}
+
+.dashboard-page .card-subtitle {
+    font-size: 0.78rem;
+    color: #8A9892;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.dashboard-page .dashboard-refresh {
+    border-radius: 9px;
+    font-weight: 600;
+    padding: 9px 16px;
+    box-shadow: 0 3px 8px rgba(0, 95, 75, 0.12);
+}
+
+/* =========================================
+   KPI CARDS
+========================================= */
+
+.dashboard-page .stat-card-wrapper {
+    height: 100%;
+}
+
+.dashboard-page .stat-card-wrapper > * {
+    height: 100%;
+}
+
+/* =========================================
+   CHART
+========================================= */
+
+.dashboard-page .chart-container {
+    min-height: 235px;
+}
+
+.dashboard-page .chart-bar {
+    min-width: 7px;
+    border-radius: 5px 5px 2px 2px;
+    transition: height 0.3s ease, opacity 0.2s ease;
+}
+
+.dashboard-page .chart-bar:hover {
+    opacity: 0.75;
+}
+
+.dashboard-page .chart-month {
+    font-size: 0.72rem;
+    color: #84918B;
+    font-weight: 500;
+}
+
+/* =========================================
+   LOAN PORTFOLIO
+========================================= */
+
+.dashboard-page .portfolio-total {
+    font-size: 2rem;
+    font-weight: 750;
+    letter-spacing: -1px;
+    color: #005F4B;
+}
+
+.dashboard-page .portfolio-item {
+    margin-bottom: 19px;
+}
+
+.dashboard-page .portfolio-item:last-child {
+    margin-bottom: 0;
+}
+
+.dashboard-page .progress {
+    background: #F0F3F1;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.dashboard-page .progress-bar {
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+/* =========================================
+   SUMMARY ITEMS
+========================================= */
+
+.dashboard-page .summary-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 13px 0;
+    border-bottom: 1px solid #F0F3F1;
+}
+
+.dashboard-page .summary-item:last-child {
+    border-bottom: none;
+}
+
+.dashboard-page .summary-label {
+    font-size: 0.83rem;
+    color: #718079;
+}
+
+.dashboard-page .summary-value {
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: #263E35;
+}
+
+/* =========================================
+   TABLES
+========================================= */
+
+.dashboard-page .table {
+    font-size: 0.82rem;
+    margin-bottom: 0;
+}
+
+.dashboard-page .table thead th {
+    background: #F7F9F8;
+    color: #73827B;
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.45px;
+    padding: 13px 12px;
+    border-bottom: 1px solid #E9EFEC;
+    white-space: nowrap;
+}
+
+.dashboard-page .table tbody td {
+    padding: 13px 12px;
+    border-color: #F0F3F1;
+    color: #52645B;
+}
+
+.dashboard-page .table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.dashboard-page .table-hover tbody tr:hover {
+    background: #F8FBF9;
+}
+
+/* =========================================
+   BADGES
+========================================= */
+
+.dashboard-page .badge {
+    font-size: 0.68rem;
+    font-weight: 650;
+    padding: 6px 9px;
+    border-radius: 6px;
+    letter-spacing: 0.1px;
+}
+
+/* =========================================
+   EMPTY STATES
+========================================= */
+
+.dashboard-page .empty-state {
+    padding: 35px 15px;
+    text-align: center;
+    color: #98A59F;
+}
+
+.dashboard-page .empty-state i {
+    font-size: 1.8rem;
+    margin-bottom: 12px;
+    color: #C4D2CB;
+}
+
+.dashboard-page .empty-state p {
+    font-size: 0.82rem;
+    margin-bottom: 0;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 767px) {
+    .dashboard-page .page-title {
+        font-size: 1.25rem;
+    }
+
+    .dashboard-page .content-card {
+        border-radius: 11px;
+    }
+
+    .dashboard-page .table {
+        min-width: 500px;
+    }
+}
+
+
+
+/* Recent Loan Activities */
+
+.loan-activity-list {
+    position: relative;
+}
+
+.loan-activity-item {
+    position: relative;
+}
+
+.loan-activity-icon {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.loan-activity-line {
+    width: 2px;
+    flex: 1;
+    min-height: 30px;
+    background: #E8EFEB;
+    margin-top: 7px;
+    margin-bottom: 0;
+}
+
+.loan-activity-item:last-child .loan-activity-line {
+    display: none;
+}
+
+.loan-activity-item:last-child > div:last-child {
+    padding-bottom: 0 !important;
+}
+
+@media (max-width: 576px) {
+    .loan-activity-item {
+        gap: 10px !important;
+    }
+
+    .loan-activity-icon > div {
+        width: 36px !important;
+        height: 36px !important;
+    }
+}
+
+
+/* =========================================
+   COMPACT DASHBOARD
+========================================= */
+
+.dashboard-compact {
+    font-size: 13px;
+    color: #343A40;
+}
+
+.dashboard-compact .page-title {
+    font-size: 21px;
+    font-weight: 700;
+    letter-spacing: -0.4px;
+}
+
+.dashboard-compact .page-subtitle {
+    font-size: 12px;
+    color: #7A858E;
+}
+
+.dashboard-compact .section-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: #26332F;
+    margin-bottom: 2px;
+}
+
+.dashboard-compact small {
+    font-size: 11px;
+}
+
+.dashboard-compact .content-card {
+    background: #FFFFFF;
+    border: 1px solid #E9EEEB;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.025);
+    padding: 16px !important;
+}
+
+.dashboard-compact .row {
+    --bs-gutter-x: 12px;
+    --bs-gutter-y: 12px;
+}
+
+.dashboard-compact .mb-4 {
+    margin-bottom: 16px !important;
+}
+
+.dashboard-compact .mb-3 {
+    margin-bottom: 12px !important;
+}
+
+.dashboard-compact .p-4 {
+    padding: 14px !important;
+}
+
+.dashboard-compact .p-3 {
+    padding: 12px !important;
+}
+
+/* KPI and summary values */
+.dashboard-compact h2 {
+    font-size: 22px;
+}
+
+.dashboard-compact h3 {
+    font-size: 20px;
+}
+
+.dashboard-compact h5 {
+    font-size: 17px;
+}
+
+.dashboard-compact .fw-bold {
+    letter-spacing: -0.2px;
+}
+
+/* Tables */
+.dashboard-compact .table {
+    font-size: 11px;
+}
+
+.dashboard-compact .table th {
+    font-size: 10px;
+    font-weight: 700;
+    color: #7A858E;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+    white-space: nowrap;
+    padding: 9px 7px;
+}
+
+.dashboard-compact .table td {
+    padding: 10px 7px;
+}
+
+.dashboard-compact .table tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+/* Badges */
+.dashboard-compact .badge {
+    font-size: 10px;
+    font-weight: 600;
+    padding: 4px 7px;
+}
+
+/* Activity lists */
+.dashboard-compact .fund-transaction-list,
+.dashboard-compact .loan-activity-list {
+    font-size: 12px;
+}
+
+.dashboard-compact .fund-transaction-list > div,
+.dashboard-compact .loan-activity-list > div {
+    padding-top: 10px !important;
+    padding-bottom: 10px !important;
+}
+
+/* Buttons */
+.dashboard-compact .dashboard-refresh {
+    font-size: 11px;
+    padding: 7px 12px;
+}
+
+/* Responsive */
+@media (max-width: 767px) {
+    .dashboard-compact .page-title {
+        font-size: 19px;
+    }
+
+    .dashboard-compact .content-card {
+        padding: 13px !important;
+    }
+}
